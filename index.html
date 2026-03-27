@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salão Scheila Santos – Tijucas, SC</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="navbar">
+  <a href="#" class="nav-logo">Scheila <span>Santos</span></a>
+  <ul class="nav-links">
+    <li><a href="#servicos">Serviços</a></li>
+    <li><a href="#sobre">Sobre</a></li>
+    <li><a href="#galeria">Galeria</a></li>
+    <li><a href="#depoimentos">Depoimentos</a></li>
+    <li><a href="#horarios">Horários</a></li>
+    <li><a href="#contato" class="nav-cta">Agendar</a></li>
+  </ul>
+  <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#servicos" onclick="closeMenu()">Serviços</a>
+  <a href="#sobre" onclick="closeMenu()">Sobre</a>
+  <a href="#galeria" onclick="closeMenu()">Galeria</a>
+  <a href="#depoimentos" onclick="closeMenu()">Depoimentos</a>
+  <a href="#horarios" onclick="closeMenu()">Horários</a>
+  <a href="#contato" onclick="closeMenu()">Agendar agora</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="hero-left">
+    <div class="hero-tag">Tijucas, Santa Catarina</div>
+    <h1 class="hero-title">
+      Beleza que<br><em>transforma</em><br>você.
+    </h1>
+    <p class="hero-desc">
+      Especialistas em cortes, coloração, tratamentos e muito mais. Realce sua beleza com quem entende do assunto.
+    </p>
+    <div class="hero-btns">
+      <a href="#contato" class="btn-primary">Agendar pelo WhatsApp</a>
+      <a href="#servicos" class="btn-outline">Ver Serviços</a>
+    </div>
+    <div class="hero-left-deco">
+      <div class="star-row">
+        <span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span><span class="star">★</span>
+      </div>
+      <span class="star-text">+200 clientes satisfeitas</span>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-image-bg"></div>
+    <div class="hero-ornament"></div>
+    <div class="hero-icon-wrap">
+      <div class="hero-scissors"><img src="./2.png" alt=""></div>
+      <div class="hero-icon-label">Arte & Cuidado</div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <span class="stat-num">10+</span>
+        <span class="stat-label">Anos</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">500+</span>
+        <span class="stat-label">Clientes</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">5★</span>
+        <span class="stat-label">Avaliação</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIÇOS -->
+<section id="servicos">
+  <div style="max-width:1100px;margin:0 auto;text-align:center;">
+    <div class="section-tag" style="justify-content:center;">Nossos Serviços</div>
+    <h2 class="section-title" style="margin:0 auto 0.5rem;">Tudo o que você<br><em>precisa</em> em um lugar</h2>
+    <p class="section-sub" style="margin: 0 auto;">Do corte ao tratamento, cada serviço é realizado com dedicação e técnica apurada.</p>
+  </div>
+  <div class="services-grid reveal">
+    <div class="service-card">
+      <span class="service-icon">✂️</span>
+      <div class="service-name">Corte de Cabelo</div>
+      <p class="service-desc">Cortes modernos e clássicos adaptados ao seu rosto, estilo e personalidade.</p>
+      <span class="service-price">A partir de R$ 45</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">🎨</span>
+      <div class="service-name">Coloração</div>
+      <p class="service-desc">Tintura, mechas, balayage e ombré hair com produtos de alta qualidade.</p>
+      <span class="service-price">A partir de R$ 120</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">✨</span>
+      <div class="service-name">Hidratação</div>
+      <p class="service-desc">Tratamentos profundos que devolvem o brilho, maciez e vitalidade aos fios.</p>
+      <span class="service-price">A partir de R$ 80</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">💆</span>
+      <div class="service-name">Escova & Progressiva</div>
+      <p class="service-desc">Escova modeladora, blowout e progressiva brasileira para um liso perfeito.</p>
+      <span class="service-price">A partir de R$ 90</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">💅</span>
+      <div class="service-name">Manicure & Pedicure</div>
+      <p class="service-desc">Unhas sempre impecáveis com esmaltação, gel e alongamento em diversas técnicas.</p>
+      <span class="service-price">A partir de R$ 35</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">🌸</span>
+      <div class="service-name">Design de Sobrancelha</div>
+      <p class="service-desc">Henna, micropigmentação e design personalizado para um olhar marcante.</p>
+      <span class="service-price">A partir de R$ 40</span>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<div id="sobre">
+  <div class="sobre-visual reveal">
+    <div class="sobre-circle">
+      <div class="sobre-circle-inner"><img src="./2.png" alt=""></div>
+    </div>
+    <div class="sobre-badge">
+      <span class="sobre-badge-num">10+</span>
+      <span class="sobre-badge-label">anos de experiência</span>
+    </div>
+  </div>
+  <div class="sobre-text reveal">
+    <div class="section-tag">Quem somos</div>
+    <h2 class="section-title">Paixão pela<br><em>beleza feminina</em></h2>
+    <p class="section-sub">O Salão Scheila Santos nasceu do amor pelo cuidado e pela transformação. Em Tijucas, SC, somos referência em atendimento personalizado, técnicas atuais e produtos premium.</p>
+    <br>
+    <div class="sobre-line">
+      <span class="sobre-line-icon">🌿</span>
+      <p class="sobre-line-text">Produtos profissionais e seguros, respeitando a saúde dos seus cabelos.</p>
+    </div>
+    <div class="sobre-line">
+      <span class="sobre-line-icon">🎓</span>
+      <p class="sobre-line-text">Equipe constantemente atualizada com as tendências do mercado.</p>
+    </div>
+    <div class="sobre-line">
+      <span class="sobre-line-icon">💛</span>
+      <p class="sobre-line-text">Ambiente acolhedor e atendimento totalmente personalizado para você.</p>
+    </div>
+    <br>
+    <a href="#contato" class="btn-primary">Agende seu horário</a>
+  </div>
+</div>
+
+<!-- GALERIA -->
+<section id="galeria">
+  <div class="galeria-header reveal">
+    <div class="section-tag">Galeria</div>
+    <h2 class="section-title">Nossos<br><em>trabalhos</em></h2>
+  </div>
+  <div class="galeria-grid reveal">
+    <div class="gal-item">
+      <div class="gal-bg gal-bg-1">✂️</div>
+      <div class="gal-label">Corte & Estilo</div>
+    </div>
+    <div class="gal-item">
+      <div class="gal-bg gal-bg-2">🎨</div>
+      <div class="gal-label">Coloração</div>
+    </div>
+    <div class="gal-item">
+      <div class="gal-bg gal-bg-3">✨</div>
+      <div class="gal-label">Hidratação</div>
+    </div>
+    <div class="gal-item">
+      <div class="gal-bg gal-bg-4">💅</div>
+      <div class="gal-label">Manicure</div>
+    </div>
+    <div class="gal-item">
+      <div class="gal-bg gal-bg-5">🌸</div>
+      <div class="gal-label">Sobrancelha</div>
+    </div>
+  </div>
+</section>
+
+<!-- DEPOIMENTOS -->
+<section id="depoimentos">
+  <div class="dep-header reveal">
+    <div class="section-tag">Depoimentos</div>
+    <h2 class="section-title" style="color:var(--white);">O que nossas<br><em style="color:var(--gold);">clientes dizem</em></h2>
+  </div>
+  <div class="dep-grid reveal">
+    <div class="dep-card">
+      <div class="dep-stars">
+        <span class="dep-star">★</span><span class="dep-star">★</span><span class="dep-star">★</span><span class="dep-star">★</span><span class="dep-star">★</span>
+      </div>
+      <p class="dep-text">"Simplesmente incrível! A Scheila entendeu exatamente o que eu queria. Saí do salão me sentindo uma nova pessoa. Recomendo demais!"</p>
+      <div class="dep-author">
+        <div class="dep-avatar">AM</div>
+        <div>
+          <div class="dep-name">Ana Luiza</div>
+          <div class="dep-loc">Tijucas, SC</div>
+        </div>
+      </div>
+    </div>
+    <div class="dep-card">
+      <div class="dep-stars">
+        <span class="dep-star">★</span><span class="dep-star">★</span><span class="dep-star">★</span><span class="dep-star">★</span><span class="dep-star">★</span>
+      </div>
+      <p class="dep-text">"Melhor salão de Tijucas sem dúvidas. Ambiente aconchegante, atendimento atencioso e resultado perfeito na coloração!"</p>
+      <div class="dep-author">
+        <div class="dep-avatar">JF</div>
+        <div>
+          <div class="dep-name">Julia Ferreira</div>
+          <div class="dep-loc">Tijucas, SC</div>
+        </div>
+      </div>
+    </div>
+    <div class="dep-card">
+      <div class="dep-stars">
+        <span class="dep-star">★</span><span class="dep-star">★</span><span class="dep-star">★</span><span class="dep-star">★</span><span class="dep-star">★</span>
+      </div>
+      <p class="dep-text">"Faço hidratação aqui há anos e meu cabelo nunca esteve tão saudável. Profissionalismo e carinho em cada detalhe."</p>
+      <div class="dep-author">
+        <div class="dep-avatar">CR</div>
+        <div>
+          <div class="dep-name">Camila Ribeiro</div>
+          <div class="dep-loc">Tijucas, SC</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HORÁRIOS -->
+<section id="horarios">
+  <div class="horarios-wrap reveal">
+    <div class="section-tag" style="justify-content:center;">Funcionamento</div>
+    <h2 class="section-title">Horários de<br><em>atendimento</em></h2>
+    <table class="horario-table" id="horarioTable">
+      <tr><td>Segunda-feira</td><td>09:00 – 18:00</td></tr>
+      <tr><td>Terça-feira</td><td>09:00 – 18:00</td></tr>
+      <tr><td>Quarta-feira</td><td>09:00 – 18:00</td></tr>
+      <tr><td>Quinta-feira</td><td>09:00 – 18:00</td></tr>
+      <tr><td>Sexta-feira</td><td>09:00 – 19:00</td></tr>
+      <tr><td>Sábado</td><td>08:00 – 17:00</td></tr>
+      <tr><td>Domingo</td><td class="closed">Fechado</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section id="contato">
+  <div class="contato-wrap">
+    <div class="contato-info reveal">
+      <div class="section-tag">Contato</div>
+      <h2 class="section-title">Vamos cuidar<br>de <em>você</em></h2>
+      <p class="section-sub">Entre em contato para agendar ou tirar dúvidas. Estamos sempre prontas para te atender!</p>
+
+      <div class="info-item">
+        <div class="info-icon">📍</div>
+        <div>
+          <div class="info-label">Endereço</div>
+          <div class="info-value">Tijucas – SC, 88201-080</div>
+        </div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">📱</div>
+        <div>
+          <div class="info-label">WhatsApp</div>
+          <div class="info-value"><a href="https://wa.me/554892153163" target="_blank">(48) 9215-3163</a></div>
+        </div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">📸</div>
+        <div>
+          <div class="info-label">Instagram</div>
+          <div class="info-value"><a href="https://instagram.com/dosscheila" target="_blank">@dosscheila</a></div>
+        </div>
+      </div>
+      <div class="info-item">
+        <div class="info-icon">🕐</div>
+        <div>
+          <div class="info-label">Horário hoje</div>
+          <div class="info-value" id="horarioHoje">Carregando...</div>
+        </div>
+      </div>
+
+      <div class="social-row">
+        <a class="social-btn" href="https://wa.me/554892153163" target="_blank" title="WhatsApp">📱</a>
+        <a class="social-btn" href="https://instagram.com/scheilasantos.salao" target="_blank" title="Instagram">📸</a>
+        <a class="social-btn" href="https://facebook.com" target="_blank" title="Facebook">💬</a>
+      </div>
+    </div>
+
+    <div class="reveal">
+      <div class="contato-form" id="contatoForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nome</label>
+            <input type="text" placeholder="Seu nome completo" id="nome">
+          </div>
+          <div class="form-group">
+            <label>Telefone</label>
+            <input type="tel" placeholder="(48) 99215-3163" id="telefone">
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Serviço desejado</label>
+          <select id="servico">
+            <option value="">Selecione um serviço...</option>
+            <option>Corte de Cabelo</option>
+            <option>Coloração</option>
+            <option>Hidratação</option>
+            <option>Escova & Progressiva</option>
+            <option>Manicure & Pedicure</option>
+            <option>Design de Sobrancelha</option>
+            <option>Outros</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Mensagem</label>
+          <textarea placeholder="Conta pra gente o que você precisa..." id="mensagem"></textarea>
+        </div>
+        <button class="form-submit" onclick="enviarWhatsApp()">Enviar pelo WhatsApp 💬</button>
+        <button class="form-submit" onclick="enviarFormulario()" style="background: var(--brown); box-shadow: none; margin-top: 0;">Enviar mensagem</button>
+      </div>
+      <div class="form-success" id="formSuccess">
+        <div style="font-size:2.5rem;margin-bottom:1rem;">🌸</div>
+        <div>Mensagem enviada com sucesso!</div>
+        <div style="font-size:0.9rem;font-family:'DM Sans',sans-serif;color:var(--text-muted);margin-top:0.5rem;">Entraremos em contato em breve.</div>
+        <button class="btn-outline" onclick="resetForm()" style="margin-top:1.5rem;font-size:0.85rem;">Enviar outra mensagem</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Scheila <span>Santos</span></div>
+  <div class="footer-tagline">Salão de Beleza • Tijucas, SC</div>
+  <div class="footer-sep"></div>
+  <div class="footer-copy">© 2024 Salão Scheila Santos. Todos os direitos reservados.</div>
+</footer>
+
+<!-- WhatsApp float -->
+<a class="wpp-float" href="https://wa.me/554892153163?text=Olá! Gostaria de agendar um horário no Salão Scheila Santos." target="_blank" title="Fale conosco no WhatsApp">
+  💬
+</a>
+
+<script>
+  // Nav scroll
+  window.addEventListener('scroll', () => {
+    document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 30);
+  });
+
+  // Mobile menu
+  function toggleMenu() {
+    document.getElementById('mobileMenu').classList.toggle('open');
+  }
+  function closeMenu() {
+    document.getElementById('mobileMenu').classList.remove('open');
+  }
+
+  // Reveal on scroll
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) {
+        setTimeout(() => e.target.classList.add('visible'), i * 80);
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+
+  // Horário hoje
+  const dias = ['Domingo','Segunda-feira','Terça-feira','Quarta-feira','Quinta-feira','Sexta-feira','Sábado'];
+  const horarios = [null, '09:00–18:00', '09:00–18:00', '09:00–18:00', '09:00–18:00', '09:00–19:00', '08:00–17:00'];
+  const hoje = new Date().getDay();
+  const horarioHoje = horarios[hoje];
+  document.getElementById('horarioHoje').textContent = horarioHoje
+    ? `${dias[hoje]}: ${horarioHoje}`
+    : `${dias[hoje]}: Fechado`;
+
+  // Highlight today in table
+  const rows = document.querySelectorAll('.horario-table tr');
+  if (hoje > 0 && hoje <= 6) {
+    rows[hoje - 1].classList.add('today-row');
+  }
+
+  // WhatsApp form send
+  function enviarWhatsApp() {
+    const nome = document.getElementById('nome').value.trim();
+    const telefone = document.getElementById('telefone').value.trim();
+    const servico = document.getElementById('servico').value;
+    const mensagem = document.getElementById('mensagem').value.trim();
+    if (!nome) { alert('Por favor, informe seu nome.'); return; }
+    const texto = `Olá! Sou ${nome}${telefone ? ', tel: ' + telefone : ''}. Gostaria de agendar: *${servico || 'Serviço a definir'}*.${mensagem ? ' ' + mensagem : ''}`;
+    window.open('https://wa.me/554892153163?text=' + encodeURIComponent(texto), '_blank');
+  }
+
+  function enviarFormulario() {
+    const nome = document.getElementById('nome').value.trim();
+    if (!nome) { alert('Por favor, informe seu nome.'); return; }
+    document.getElementById('contatoForm').style.display = 'none';
+    document.getElementById('formSuccess').style.display = 'block';
+  }
+
+  function resetForm() {
+    document.getElementById('nome').value = '';
+    document.getElementById('telefone').value = '';
+    document.getElementById('servico').value = '';
+    document.getElementById('mensagem').value = '';
+    document.getElementById('contatoForm').style.display = 'flex';
+    document.getElementById('formSuccess').style.display = 'none';
+  }
+</script>
+</body>
+</html>
